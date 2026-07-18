@@ -1,0 +1,4 @@
+Model,ROC AUC,Gini,Precision,Recall,F1,KS
+Logistic Regression (WOE),0.7797,0.5594,0.6268,0.5809,0.603,0.5512
+Random Forest,0.8844,0.7689,0.7421,0.6562,0.6965,0.6254
+XGBoost,0.8889,0.7777,0.7302,0.6705,0.699,0.6346
