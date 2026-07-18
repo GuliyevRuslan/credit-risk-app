@@ -64,7 +64,10 @@ if st.button("Predict Risk"):
     prob = model.predict_proba(input_encoded)[:, 1][0]
 
     st.subheader(f"Predicted Probability of Default ({model_choice}): {prob:.2%}")
-    if prob > 0.5:
-        st.error("High Risk")
-    else:
+
+    if prob < 0.10:
         st.success("Low Risk")
+    elif prob < 0.20:
+        st.warning("Medium Risk")
+    else:
+        st.error("High Risk")
